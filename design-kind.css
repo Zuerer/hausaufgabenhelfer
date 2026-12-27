@@ -125,3 +125,14 @@ aside{display:grid;gap:12px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 a.go{display:inline-block;border-radius:99px;text-decoration:none}#list .note{background:#fff3d6;color:#2a1c00;opacity:1}#list .note a{color:inherit;font-weight:700}.row+h3{margin-top:24px}.two .ck{margin:0}.two .ck span{align-self:center}.row:has(>a.go){margin-bottom:14px}.one a.go{color:var(--goink)}.one .card input[type=radio]{width:24px;height:24px;margin:1px 0}.one .card li{margin:0 0 8px}.one .card [aria-pressed=true]{outline:3px solid var(--go);outline-offset:-3px}
 .one .limit{margin:0 0 16px;gap:20px}.one .limit .ck{margin:0;align-items:center}
+
+/* Hausaufgaben mit Datum */
+#ha{margin:16px 0 24px}#ha .h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}#ha h2{font-size:22px;margin:0}
+#ha [role=status]{margin:8px 0 0;color:var(--mute)}#ha [role=status]:empty{display:none}
+#ha ul{list-style:none;margin:8px 0 0;padding:0}#ha li{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line)}#ha li:first-child{border-top:0}
+#ha li label{flex:1;display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:center;margin:0;padding:12px 0;font-weight:400;font-size:17px;cursor:pointer;overflow-wrap:anywhere}
+#ha li input{width:26px;height:26px;margin:0}#ha li small{display:block;color:var(--mute);font-size:15px}#ha li .spaet{color:var(--red);font-weight:600}
+#ha .fertig span{text-decoration:line-through;opacity:.65}#ha li button{flex:none;width:44px;min-height:44px;padding:0;background:none;color:var(--mute)}
+#ha form{margin-top:16px}#ha form input,#ha form select{width:100%;font-size:18px;margin-top:4px}#ha form input[type=date]{max-width:14em}
+#ha select{font:inherit;font-size:18px;color:var(--ink);background:var(--field);border:0;border-radius:14px;padding:10px 16px;min-height:54px}
+#ha .bis>.row{margin:8px 0 14px}#ha .bis button{padding:10px 16px}#ha .bis [aria-pressed=true]{background:var(--go);color:var(--goink)}
