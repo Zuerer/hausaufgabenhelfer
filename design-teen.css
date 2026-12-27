@@ -121,3 +121,5 @@ aside{display:grid;gap:12px}
 @media(max-width:420px){.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:680px){#faecher{grid-template-columns:repeat(2,minmax(0,1fr))}#faecher button{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;min-height:118px;padding:16px}#faecher b{align-self:flex-start;font-size:17px;hyphens:auto;overflow-wrap:anywhere}#faecher button>span{display:none}#faecher svg{align-self:flex-start;margin:0}.zw{margin:22px 0 10px;font-size:20px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+a.go{display:inline-block;border-radius:14px;text-decoration:none}#list .note{background:#fff3d6;color:#2a1c00;opacity:1}#list .note a{color:inherit;font-weight:700}.row+h3{margin-top:24px}.two .ck{margin:0}.two .ck span{align-self:center}.row:has(>a.go){margin-bottom:14px}.one a.go{color:var(--goink)}.one .card input[type=radio]{width:24px;height:24px;margin:1px 0}.one .card li{margin:0 0 8px}.one .card [aria-pressed=true]{outline:3px solid var(--go);outline-offset:-3px}
+.one .limit{margin:0 0 16px;gap:20px}.one .limit .ck{margin:0;align-items:center}
