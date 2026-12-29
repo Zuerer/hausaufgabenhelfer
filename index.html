@@ -15,6 +15,7 @@
 <div data-view="home"><div class="hero"><div class="tx"><h2><span class="nur-kind">Was machen wir heute?</span><span class="nur-teen">Was steht heute an?</span></h2><p><span class="nur-kind">In welcher Klasse bist du?</span><span class="nur-teen">Deine Klasse</span></p><div class="pens" id="pens" role="group" aria-label="Klasse"></div></div><svg class="nur-kind" viewBox="0 0 200 200" aria-hidden="true"><use href="#pal"/></svg><svg class="art nur-teen" viewBox="0 0 440 360" aria-hidden="true"><g stroke="#ffffff" stroke-opacity=".22" stroke-width="1.5"><path d="M0 60H440M0 120H440M0 180H440M0 240H440M0 300H440M60 0V360M120 0V360M180 0V360M240 0V360M300 0V360M360 0V360M420 0V360"/></g>
 <circle cx="300" cy="120" r="90" fill="#d3f85a"/><path d="M300 120V30a90 90 0 0 1 90 90z" fill="#14121a"/><path d="M120 300L240 300 240 180z" fill="#ff6a3d"/><path d="M222 300v-18h18" fill="none" stroke="#14121a" stroke-width="4"/>
 <path d="M0 330C90 330 110 60 210 60S330 300 440 300" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><g fill="#fff" stroke="#5533ff" stroke-width="5"><circle cx="210" cy="60" r="11"/><circle cx="104" cy="194" r="11"/><circle cx="357" cy="248" r="11"/></g></svg></div>
+<section class="card" id="quests" aria-label="Quests" hidden></section>
 <section class="card" id="lgruf" aria-label="Lerngruppe" hidden></section>
 <section class="card" id="ha" aria-label="Meine Hausaufgaben" hidden></section>
 <h2 class="zw">Fächer</h2><div class="tiles" id="faecher">
@@ -37,7 +38,7 @@
 <p class="foot">created by Patric Zürcher</p>
 <input type="file" id="cam" accept="image/*" capture="environment" hidden><input type="file" id="gal" accept="image/jpeg,image/png,image/webp" multiple hidden></div>
 <section id="list" data-view="home work" aria-label="Dein Blatt" aria-live="polite" hidden></section>
-<div data-view="work"><section id="team" aria-label="Deine Gruppe" hidden></section><div class="tabs" id="tabs" role="group" aria-label="Thema"></div>
+<div data-view="work"><p id="questzeile" role="status" hidden></p><section id="team" aria-label="Deine Gruppe" hidden></section><div class="tabs" id="tabs" role="group" aria-label="Thema"></div>
 <main><section class="sheet" id="sheet" aria-label="Aufgabe">
 <div class="top"><span id="where"></span><span class="dots" id="dots"></span></div>
 <form id="f" autocomplete="off"><div id="task"></div><div class="pic" id="pic"></div><div class="row" id="acts"></div></form>
