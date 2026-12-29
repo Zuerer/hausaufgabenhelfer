@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="design-teen.css">
 <style>.t{max-width:720px;margin:auto;padding:30px 0 60px}.t h1{font-size:clamp(28px,5vw,42px);line-height:1.1}.t h2{font-size:22px;margin:28px 0 6px}.t a{color:inherit}.leer{background:var(--note);color:var(--noteink);padding:2px 8px;border-radius:6px}</style></head><body><main class="wrap"><div class="t">
 <h1>Datenschutzbestimmungen</h1>
-<p><span class="leer">Entwurf, Fassung 2026-12-29-3. Bevor die App für andere Familien geöffnet wird, von einer Fachperson prüfen lassen.</span></p>
+<p><span class="leer">Entwurf, Fassung 2026-12-29-4. Bevor die App für andere Familien geöffnet wird, von einer Fachperson prüfen lassen.</span></p>
 <h2>In Kürze</h2>
 <p>Der Hausaufgabenhelfer speichert so wenig wie möglich. Es gibt keine Werbung und keine Auswertung des Nutzungsverhaltens. Kinder können die App erst benutzen, wenn ein Elternteil zugestimmt hat. Eltern können die Zustimmung jederzeit zurückziehen. Die Foto-Hilfe mit künstlicher Intelligenz ist ausgeschaltet, bis ein Elternteil sie für das Kind einschaltet.</p>
 <h2>Wer ist verantwortlich?</h2>
@@ -20,9 +20,10 @@
 <li><b>Lösungen:</b> bis wann ein Elternteil Lösungen freigeschaltet hat.</li>
 <li><b>Zusammen lernen:</b> eine zufällige Kontonummer, der gewählte Gruppenname (zum Beispiel «Falke»), die Aufgabe, der Stand und die Nummer der fertigen Kurznachricht. Andere Kinder derselben Gruppe sehen Gruppenname, Stand und Kurznachricht. Echte Namen, E-Mail-Adressen und eigene Texte werden nicht übertragen.</li>
 <li><b>Lerngruppen:</b> der Name der Gruppe, den ein Elternteil eingibt, wer sie wann erstellt hat, und die zufälligen Kontonummern der Kinder und Eltern darin mit ihrem Gruppennamen. Wer in der Gruppe ist, sieht diese Angaben. Echte Namen und E-Mail-Adressen gehören nicht dazu. Macht ein Kind mit, sieht auch sein Elternteil die Gruppe und kann das Kind jederzeit herausnehmen. </li>
+<li><b>Anfragen für neue Lerngruppen:</b> der gewünschte Name der Gruppe, die Kontonummer des Elternteils und der Zeitpunkt. Patric Zürcher sieht sie als Betreiber und gibt die Gruppe frei oder lehnt sie ab. Nach der Freigabe wird die Anfrage gelöscht, nach einer Absage, wenn das Elternteil sie ausblendet oder das Konto löscht.</li>
 <li><b>Einladungen:</b> der Code, die Lerngruppe, wer ihn erstellt hat, und ein Kürzel, das das Elternteil dafür eingibt. Wer den Code hat, kann diese Angaben sehen. Er gilt einmal und höchstens eine Woche. Beim Einlösen wird er gelöscht, sonst, wenn das Elternteil ihn, die Lerngruppe oder das Konto löscht.</li>
-<li><b>Zugang:</b> Die App ist geschlossen. Gespeichert sind die E-Mail-Adressen der Familie, die die App betreibt. Bei Eltern aus anderen Familien speichern wir, wer sie wann eingeladen hat und das Kürzel dafür. Dieser Eintrag wird mit dem Konto gelöscht.</li>
-<li><b>Verwaltung:</b> Patric Zürcher sieht als Betreiber eine Liste der Elternkonten: zufällige Kontonummer, Zeitpunkt der Zustimmung, Kürzel der Einladung und Anzahl Kinder. Er kann eine Familie sperren und eine gesperrte Familie löschen. Bei einer Sperre speichern wir die Kontonummer des Elternteils und den Zeitpunkt.</li>
+<li><b>Zugang:</b> Die App ist geschlossen. Gespeichert sind die direkt zugelassenen E-Mail-Adressen, zurzeit die der Familie, die die App betreibt. Bei Eltern aus anderen Familien speichern wir, wer sie wann eingeladen hat und das Kürzel dafür. Dieser Eintrag wird mit dem Konto gelöscht.</li>
+<li><b>Verwaltung:</b> Patric Zürcher sieht als Betreiber eine Liste der Elternkonten: zufällige Kontonummer, Zeitpunkt der Zustimmung, Kürzel der Einladung und Anzahl Kinder. Er sieht auch die Liste der direkt zugelassenen E-Mail-Adressen und kann Adressen hinzufügen oder entfernen. Um zugelassene Elternkonten zu erkennen, liest unser Server die E-Mail-Adressen aller Elternkonten. Er speichert sie dabei nicht zusätzlich. Patric Zürcher kann eine Familie sperren und eine gesperrte Familie samt ihren Anmeldungen löschen. Bei einer Sperre speichern wir die Kontonummer des Elternteils und den Zeitpunkt.</li>
 <li><b>Foto-Hilfe, nur wenn eingeschaltet:</b> wann ein Elternteil sie für welches Kind eingeschaltet hat sowie Anzahl Fotos und Kosten pro Monat. Fotos, Aufgaben und Antworten speichern wir nicht auf unserem Server.</li>
 </ul>
 <p>Die gewählte Klasse, die angefangene Aufgabe, die Antworten, die eingetragenen Hausaufgaben und die Quests bleiben nur im Browser des Geräts. Hausaufgaben und geschaffte Quests verlassen das Gerät erst, wenn ein Elternteil die Verbindung zum Familienplaner einschaltet.</p>
@@ -43,7 +44,7 @@
 <ul>
 <li><b>Google Firebase, Anmeldung:</b> E-Mail-Adresse oder berechneter Wert, Passwort oder berechneter Schlüssel und IP-Adresse werden von Google <b>in den USA</b> bearbeitet.</li>
 <li><b>Google Firebase, Datenbank:</b> Profil, Verknüpfung, Lerngruppen und der Schlüssel für Kinder ohne E-Mail werden in der Region Zürich gespeichert.</li>
-<li><b>Google Cloud Functions, Zürich:</b> leitet die Anfragen der Foto-Hilfe weiter. Im Protokoll stehen nur technische Angaben wie Zeitpunkt, Art und Kosten der Anfrage, keine Inhalte.</li>
+<li><b>Google Cloud Functions, Zürich:</b> leitet die Anfragen der Foto-Hilfe weiter und führt die Verwaltung aus. Im Protokoll stehen nur technische Angaben wie Zeitpunkt, Art und Kosten der Anfrage, keine Inhalte.</li>
 <li><b>Anthropic:</b> nur bei eingeschalteter Foto-Hilfe, siehe oben.</li>
 <li><b>GitHub, USA:</b> stellt die Seite bereit und kann dabei die IP-Adresse erfassen.</li>
 </ul>
