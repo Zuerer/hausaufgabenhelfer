@@ -1,0 +1,63 @@
+/* Aufteilung der App in Seiten mit einer Leiste unten. Gilt für beide Designs, Farben und Schriften kommen aus design-kind.css und design-teen.css. */
+html[data-stil=kind]{--r:28px;--rb:99px;--feldr:18px}html[data-stil=teen]{--r:20px;--rb:13px;--feldr:12px}
+body[data-v=themen] [data-view~=themen],body[data-v=ueben] [data-view~=ueben],body[data-v=ich] [data-view~=ich]{display:block}
+#app{padding-top:16px;padding-bottom:112px}body[data-v=work] #app{padding-bottom:32px}
+body:not([data-v=work]) #app{max-width:760px}
+svg.i{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;width:26px;height:26px;flex:none}
+.titel,.one h1{font-size:30px;line-height:1.12;letter-spacing:-.03em;margin:4px 0 16px;overflow-wrap:anywhere}
+.card{padding:18px;border-radius:var(--r);margin:0 0 12px}.card h2{font-size:20px;line-height:1.25;margin:0}.card h3{font-size:20px}
+.top0{padding:0 0 12px}.breit{width:100%}.card+.breit,.hell{background:var(--sheet)}.card+.go.breit{background:var(--go)}.card .chips{margin-top:14px}
+.lime{background:var(--lime);color:var(--dark);font-weight:600;padding:12px 22px}
+
+/* Leiste unten */
+.leiste{position:fixed;z-index:4;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:4px;background:var(--sheet);color:var(--mute);border-top:1px solid var(--line);padding:6px 8px max(8px,env(safe-area-inset-bottom))}
+.leiste button{flex:1 1 0;max-width:150px;min-height:56px;background:none;border-radius:16px;padding:4px 0;font-size:14px;line-height:1.3;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:2px}
+.leiste span{display:grid;place-items:center;width:60px;height:34px;border-radius:99px;position:relative}
+.leiste [aria-current]{color:var(--ink)}.leiste [aria-current] span{background:var(--lime);color:var(--dark)}
+.leiste .neu span::after{content:"";position:absolute;top:3px;right:12px;width:11px;height:11px;border-radius:50%;background:var(--red);border:2px solid var(--sheet)}
+
+/* Zeilen, die weiterführen */
+.li{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:none;color:inherit;border:0;border-top:1px solid var(--line);border-radius:0;padding:13px 0;text-decoration:none;min-height:56px;overflow-wrap:anywhere}
+.li>span{flex:1}.li b{display:block}.li small{display:block;color:var(--mute);font-size:15px;font-weight:400}.li>i{font-style:normal;color:var(--mute);font-size:15px;font-weight:400}.li>i.gut{color:light-dark(#3c6300,#d3f85a);font-weight:600}
+.li::after{content:"";width:9px;height:9px;border:solid var(--mute);border-width:2.5px 2.5px 0 0;transform:rotate(45deg);flex:none;margin-right:4px}.li.ohne::after{display:none}.li.rot{color:light-dark(#b3260a,#ff8a63);font-weight:600}
+.liste{padding:4px 18px}.liste>:first-child,.liste>[hidden]+.li,dialog .h+.li{border-top:0}.liste a.li{color:inherit}.gt{font-size:16px;font-weight:600;color:var(--soft);margin:20px 4px 8px;letter-spacing:0}
+.card>.li:last-child{margin-bottom:-10px}
+.zu{display:inline-flex;align-items:center;gap:8px;background:none;font-weight:600;padding:0 8px 0 0;margin:-6px 0 4px}.zu::before{content:"";width:10px;height:10px;border:solid;border-width:0 0 2.5px 2.5px;transform:rotate(45deg);margin-left:4px}
+
+.zwei{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 8px}.zwei>*{flex:1 1 130px;display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 10px}
+
+/* Heute */
+.hero{display:block;min-height:0;position:relative;border-radius:var(--r);padding:18px 20px;margin:0 0 12px}
+.hero h1{margin:0 0 6px;font-size:17px;color:var(--lime);letter-spacing:0}.hero h2{font-size:30px;line-height:1.1;letter-spacing:-.03em;margin:0;max-width:none;padding-right:104px;min-height:66px}.hero p{margin:12px 0 6px;font-size:15px;opacity:.9}
+.hero>svg{position:absolute;top:12px;right:14px;width:104px;height:104px;margin:0}
+.pens,html[data-stil=teen] .pens{display:grid;grid-template-columns:repeat(9,1fr);max-width:none;gap:4px}.pens button,html .pens button{width:auto;height:auto;min-height:44px;padding:0;font-size:18px}
+html[data-stil=kind] .pens button{aspect-ratio:1;min-height:0;max-width:56px;width:100%;justify-self:center}html[data-stil=kind] .pens [aria-pressed=true]{transform:none}
+@media(min-width:620px){.hero{padding:26px 28px}.hero h2{font-size:42px;padding-right:180px;min-height:70px}.hero>svg{width:160px;height:160px;top:10px;right:24px}.pens{margin-top:10px}.pens,html[data-stil=teen] .pens{gap:8px}}
+#lgruf{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}#lgruf p{margin:0}
+#fuer{margin:10px 0 0}#fuer select{background:var(--field)}
+#blaetter,#ha ul{list-style:none;margin:0;padding:0}#blaetter li{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line)}#blaetter li:first-child,#blaetter:empty+#ha li:first-child{border-top:0}#blaetter .li{border:0}
+#ha,#ha p{margin:0}.q em{font-style:normal;font-weight:600;background:var(--lime);color:var(--dark);border-radius:99px;padding:5px 12px;font-size:15px;white-space:nowrap}
+#ha li:first-child{border-top:1px solid var(--line)}#blaetter .x{flex:none;min-width:44px;min-height:44px;padding:0;background:none;color:var(--mute)}
+#haus:has(#ha form) #blaetter,#haus:has(#ha form) .zwei,#blaetter:not(:empty)+#ha .leer{display:none}#haus:has(#ha form) #ha ul{display:none}
+#lesung:not(:empty),#notiz:not(:empty){margin:12px 0}#notiz:not(:empty){background:var(--sheet);color:var(--ink);border-radius:var(--r);padding:16px 18px}#lesung p,#notiz p{margin:0 0 10px}#lesung .note a,#notiz .note a{color:inherit;font-weight:700}
+#quests .h .go{flex:1}.q{display:flex;align-items:center;gap:10px;margin:14px 0}.q span{flex:1}.q b{display:block}.q small{display:block;color:var(--mute);font-size:15px}
+.card .dots{flex-wrap:wrap;gap:5px}.card .dots i{width:20px;height:8px}
+.h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+dialog{border:0;margin:auto auto 0;width:100%;max-width:620px;background:var(--sheet);color:var(--ink);border-radius:28px 28px 0 0;padding:20px 18px max(20px,env(safe-area-inset-bottom))}dialog::backdrop{background:#0009}dialog h2{margin:0;font-size:20px}dialog .foot{margin:12px 0 0}
+dialog svg.i{width:46px;height:46px;padding:10px;border-radius:14px;background:var(--lime);color:var(--dark)}
+
+/* Üben und Aufgabe */
+#faecher{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 12px}#faecher button{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:16px;min-height:118px;padding:16px;border-radius:var(--r)}#faecher b{align-self:flex-start;font-size:17px;hyphens:auto;overflow-wrap:anywhere}#faecher button>span{display:none}#faecher svg{align-self:flex-start;margin:0}
+@media(min-width:620px){#faecher{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.own{padding:0}#list{margin-top:16px}#list ul{margin-bottom:4px}#questzeile{margin-top:4px}
+
+/* Ich */
+#ziele ul{list-style:none;margin:0;padding:0}#ziele li{margin:0 0 16px}#ziele li:last-child{margin:0}#ziele em{font-style:normal;font-size:15px;font-weight:600;background:var(--lime);color:var(--dark);border-radius:99px;padding:2px 10px}#ziele small{color:var(--mute);font-size:15px}
+.bar{height:12px;border-radius:9px;background:var(--field);margin:8px 0 4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);border-radius:9px}
+.level{display:flex;align-items:center;gap:14px}.level img{width:84px;height:66px;object-fit:contain}.level b{display:block;font-size:20px;line-height:1.2}
+
+/* Elternbereich */
+.one:has(.leiste){padding-bottom:112px}.one:has(.leiste) #info:not(:empty){bottom:88px}.one:has(.leiste) .brand{font-size:17px;margin-bottom:12px}.one:has(.leiste) .brand svg{width:34px;height:34px}
+[data-kk]>.li:last-child,[data-lg]>.li:last-child{margin-top:4px}#fotokonto summary{list-style:none;cursor:pointer}#fotokonto summary::-webkit-details-marker{display:none}#fotokonto[open] summary::after{transform:rotate(135deg)}#fotokonto p{color:var(--mute);margin:0 0 14px}
+#kinder .blatt{background:var(--sheet)}#kinder .blatt .alt{background:var(--field)}.leute:last-child{margin:0}#kinder>.card>.ck,.card .ck{margin-top:14px}
+#haus .zwei .go{flex:1.5 1 164px;white-space:nowrap}.foot a{color:inherit}.one .zwei>*{padding:12px 6px}
